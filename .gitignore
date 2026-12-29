@@ -1,0 +1,19 @@
+# Build output
+/build/
+/out/
+*.exe
+*.pdb
+
+# Editors
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+
+# System
+.DS_Store
+Thumbs.db
+
+# Third-party art and sounds: their licence does not allow redistribution.
+# See "Assets" in README.md. The game runs without them.
+/assets/local/
